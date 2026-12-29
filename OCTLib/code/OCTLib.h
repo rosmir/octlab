@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: OCTLib.h 74 2010-03-09 05:18:33Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

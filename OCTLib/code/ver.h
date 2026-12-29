@@ -1,6 +1,6 @@
 //
 // $Id: ver.h 71 2010-03-07 06:04:48Z rosmir $
-// Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+// Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 // All rights reserved.
 // web-site: www.OCTLab.org
 //

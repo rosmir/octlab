@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: lin_interpl_FFT.cpp 50 2010-02-05 06:46:53Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

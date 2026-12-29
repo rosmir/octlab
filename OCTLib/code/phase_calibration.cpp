@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: phase_calibration.cpp 25 2010-01-19 05:47:46Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

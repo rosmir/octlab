@@ -90,7 +90,7 @@
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="OCTLab Installer" Type="Installer">
 				<Property Name="arpCompany" Type="Str">OCTLab Project</Property>
-				<Property Name="arpContact" Type="Str">Stepan Baranov (email: stepan@baranov.su)</Property>
+				<Property Name="arpContact" Type="Str">Stepan Baranov (email: stepan@baranov.us)</Property>
 				<Property Name="arpURL" Type="Str">http://OCTLab.GoogleCode.com/</Property>
 				<Property Name="BldInfo.Count" Type="Int">5</Property>
 				<Property Name="BldInfo[0].Dir" Type="Str">{7C70A160-CD68-4912-AF70-9BD87B87F0D6}</Property>

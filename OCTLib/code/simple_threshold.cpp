@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: simple_threshold.cpp 4 2010-01-06 05:06:20Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: mean_filtered_M_stripped.cpp 65 2010-02-22 21:25:17Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

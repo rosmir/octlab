@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: MZI_FFT.cpp 18 2010-01-11 05:26:47Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

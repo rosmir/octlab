@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: FFT2.cpp 2 2010-01-05 03:34:41Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****
