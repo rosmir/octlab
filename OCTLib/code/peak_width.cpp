@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: peak_width.cpp 14 2010-01-08 04:47:37Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

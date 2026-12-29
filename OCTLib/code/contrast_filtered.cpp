@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: contrast_filtered.cpp 63 2010-02-17 03:29:22Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

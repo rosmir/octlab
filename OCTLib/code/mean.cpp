@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: mean.cpp 59 2010-02-15 03:49:14Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****

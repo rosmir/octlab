@@ -1,6 +1,6 @@
 /*******************************************************************************
 *  $Id: spline_nak.cpp 3 2010-01-06 03:32:00Z rosmir $
-*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.su)
+*  Copyright (C) 2010 Stepan A. Baranov (stepan@baranov.us)
 *  All rights reserved.
 *  web-site: www.OCTLab.org
 *  *****                              *******                              *****
